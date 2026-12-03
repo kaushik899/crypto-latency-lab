@@ -1,0 +1,101 @@
+[
+ {
+  "date": "2026-12-03",
+  "symbol": "INTC",
+  "rule": "ORB5-low-2R",
+  "status": "WATCH",
+  "breakout_slot": 9,
+  "published": "10:34",
+  "entry": 62.65,
+  "stop": 60.95,
+  "target": 66.05
+ },
+ {
+  "date": "2026-12-03",
+  "symbol": "IREN",
+  "rule": "ORB5-low-2R",
+  "status": "WATCH",
+  "breakout_slot": 9,
+  "published": "10:34",
+  "entry": 16.34,
+  "stop": 15.62,
+  "target": 17.78
+ },
+ {
+  "date": "2026-12-03",
+  "symbol": "CBRS",
+  "rule": "ORB5-low-2R",
+  "status": "WATCH",
+  "breakout_slot": 9,
+  "published": "10:34",
+  "entry": 124.33,
+  "stop": 122.0,
+  "target": 128.99
+ },
+ {
+  "date": "2026-12-03",
+  "symbol": "BMNR",
+  "rule": "ORB5-low-2R",
+  "status": "WATCH",
+  "breakout_slot": 9,
+  "published": "10:34",
+  "entry": 13.44,
+  "stop": 12.99,
+  "target": 14.34
+ },
+ {
+  "date": "2026-12-03",
+  "symbol": "RGTI",
+  "rule": "ORB5-low-2R",
+  "status": "WATCH",
+  "breakout_slot": 9,
+  "published": "10:34",
+  "entry": 11.82,
+  "stop": 10.74,
+  "target": 13.98
+ },
+ {
+  "date": "2026-12-03",
+  "symbol": "QCOM",
+  "rule": "ORB5-low-2R",
+  "status": "WATCH",
+  "breakout_slot": 10,
+  "published": "10:34",
+  "entry": 166.35,
+  "stop": 164.0,
+  "target": 171.05
+ },
+ {
+  "date": "2026-12-03",
+  "symbol": "QBTS",
+  "rule": "ORB5-low-2R",
+  "status": "WATCH",
+  "breakout_slot": 9,
+  "published": "10:34",
+  "entry": 10.74,
+  "stop": 9.92,
+  "target": 12.38
+ },
+ {
+  "date": "2026-12-03",
+  "symbol": "QNT",
+  "rule": "ORB5-low-2R",
+  "status": "WATCH",
+  "breakout_slot": 10,
+  "published": "10:34",
+  "entry": 53.97,
+  "stop": 48.22,
+  "target": 65.47
+ },
+ {
+  "date": "2026-12-03",
+  "symbol": "MCHP",
+  "rule": "ORB5-low-2R",
+  "status": "WATCH",
+  "breakout_slot": 9,
+  "published": "10:34",
+  "entry": 64.68,
+  "stop": 62.9,
+  "target": 68.24
+ }
+]
