@@ -27127,7 +27127,216 @@
     "signals": 0,
     "below_cost": 34789
    }
+  },
+  {
+   "id": "20261206T2250",
+   "recordedAt": "2026-12-06T22:50:27.088299990+00:00",
+   "minutes": 20.0,
+   "where": "GitHub Actions (US East)",
+   "quotes": 278276,
+   "markets": {
+    "binance": 30,
+    "bybit": 6,
+    "coinbase": 6,
+    "kraken": 6,
+    "okx": 6
+   },
+   "binanceMarkets": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "XRP",
+    "BNB",
+    "DOGE",
+    "ZEC",
+    "STRK",
+    "PEPE",
+    "NEAR",
+    "RWUSD",
+    "HYPE",
+    "TRX",
+    "HBAR",
+    "ALGO",
+    "SUI",
+    "UNI",
+    "LTC",
+    "CKB",
+    "LINK",
+    "ADA",
+    "ENA",
+    "TAO",
+    "INJ",
+    "XPL",
+    "XLM",
+    "XAUT",
+    "AAVE",
+    "PAXG",
+    "WLD"
+   ],
+   "feedDelayMs": {
+    "coinbase": 44.5,
+    "kraken": 82.7,
+    "okx": 54.3,
+    "bybit": 60.3
+   },
+   "catchupMs": {
+    "coinbase": {
+     "median": 173,
+     "n": 467
+    },
+    "kraken": {
+     "median": 213,
+     "n": 503
+    },
+    "okx": {
+     "median": -13,
+     "n": 516
+    },
+    "bybit": {
+     "median": -8,
+     "n": 516
+    }
+   },
+   "gaps": {
+    "signals": 0,
+    "fills": 0,
+    "pnl": 0.0
+   },
+   "bot": [
+    {
+     "name": "leadlag",
+     "markets": 24,
+     "ready": 18,
+     "observations": 7340758,
+     "paper": {
+      "n": 0,
+      "pnl": 0.0,
+      "mean_bps": null,
+      "t": null,
+      "win_rate": null
+     },
+     "best": [
+      {
+       "venue": "kraken",
+       "asset": "BTC",
+       "beta": 0.3563,
+       "t": 13.91,
+       "n": 4329,
+       "count": 430863,
+       "ready": true
+      },
+      {
+       "venue": "kraken",
+       "asset": "BNB",
+       "beta": 0.3299,
+       "t": 12.89,
+       "n": 4329,
+       "count": 235682,
+       "ready": true
+      },
+      {
+       "venue": "coinbase",
+       "asset": "BNB",
+       "beta": 0.2803,
+       "t": 12.88,
+       "n": 4327,
+       "count": 35808,
+       "ready": true
+      }
+     ]
+    },
+    {
+     "name": "imbalance",
+     "markets": 123,
+     "ready": 53,
+     "observations": 2997122,
+     "paper": {
+      "n": 0,
+      "pnl": 0.0,
+      "mean_bps": null,
+      "t": null,
+      "win_rate": null
+     },
+     "best": [
+      {
+       "venue": "binance",
+       "asset": "WLFI",
+       "beta": 0.3206,
+       "t": 18.34,
+       "n": 4066,
+       "count": 12125,
+       "ready": true
+      },
+      {
+       "venue": "binance",
+       "asset": "DOT",
+       "beta": 0.3371,
+       "t": 18.23,
+       "n": 2951,
+       "count": 4954,
+       "ready": true
+      },
+      {
+       "venue": "binance",
+       "asset": "TRX",
+       "beta": 0.4181,
+       "t": 16.8,
+       "n": 4329,
+       "count": 75691,
+       "ready": true
+      }
+     ]
+    },
+    {
+     "name": "reversion",
+     "markets": 123,
+     "ready": 44,
+     "observations": 836187,
+     "paper": {
+      "n": 0,
+      "pnl": 0.0,
+      "mean_bps": null,
+      "t": null,
+      "win_rate": null
+     },
+     "best": [
+      {
+       "venue": "binance",
+       "asset": "PEPE",
+       "beta": 0.1162,
+       "t": 12.63,
+       "n": 4321,
+       "count": 27683,
+       "ready": true
+      },
+      {
+       "venue": "binance",
+       "asset": "MARSCOIN",
+       "beta": 0.1763,
+       "t": 10.87,
+       "n": 868,
+       "count": 969,
+       "ready": true
+      },
+      {
+       "venue": "binance",
+       "asset": "HUMA",
+       "beta": 0.1715,
+       "t": 10.14,
+       "n": 1553,
+       "count": 1923,
+       "ready": true
+      }
+     ]
+    }
+   ],
+   "botCounts": {
+    "observations": 92985,
+    "labels": 92535,
+    "signals": 0,
+    "below_cost": 29170
+   }
   }
  ],
- "updated": "2026-12-06T13:44:35.746200085+00:00"
+ "updated": "2026-12-06T22:50:27.088299990+00:00"
 }
