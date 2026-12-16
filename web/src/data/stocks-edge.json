@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-16T05:59:13Z",
- "universe": 5905,
+ "generated": "2026-12-16T21:08:24Z",
+ "universe": 5906,
  "researched": 149,
- "sessions": 59,
+ "sessions": 58,
  "split": "2026-11-16",
  "costs": {
   "slippage_bps": 2.0,
@@ -17,26 +17,26 @@
    "stop": "or_low",
    "target_r": 1.0,
    "in_sample": {
-    "n": 3700,
-    "days": 39,
-    "mean_R": -0.0167,
-    "t": -1.24,
-    "win": 0.491,
-    "pf": 0.96,
-    "max_dd_R": -201.4,
-    "mean_bps": -3.22,
-    "total_R": -61.83
+    "n": 3609,
+    "days": 38,
+    "mean_R": -0.0293,
+    "t": -1.63,
+    "win": 0.483,
+    "pf": 0.92,
+    "max_dd_R": -223.38,
+    "mean_bps": -6.06,
+    "total_R": -105.7
    },
    "out_of_sample": {
-    "n": 1769,
+    "n": 1818,
     "days": 20,
-    "mean_R": -0.2173,
-    "t": -3.36,
-    "win": 0.392,
-    "pf": 0.56,
-    "max_dd_R": -384.35,
-    "mean_bps": -37.81,
-    "total_R": -384.35
+    "mean_R": -0.2151,
+    "t": -3.19,
+    "win": 0.391,
+    "pf": 0.57,
+    "max_dd_R": -391.14,
+    "mean_bps": -39.67,
+    "total_R": -391.14
    },
    "selected": false,
    "validated": false
@@ -47,206 +47,26 @@
    "stop": "or_mid",
    "target_r": 2.0,
    "in_sample": {
-    "n": 3698,
-    "days": 39,
-    "mean_R": -0.0315,
-    "t": -1.36,
-    "win": 0.394,
-    "pf": 0.94,
-    "max_dd_R": -280.41,
-    "mean_bps": -4.63,
-    "total_R": -116.63
+    "n": 3607,
+    "days": 38,
+    "mean_R": -0.0459,
+    "t": -1.69,
+    "win": 0.388,
+    "pf": 0.92,
+    "max_dd_R": -298.37,
+    "mean_bps": -6.16,
+    "total_R": -165.72
    },
    "out_of_sample": {
-    "n": 1768,
+    "n": 1816,
     "days": 20,
-    "mean_R": -0.2878,
-    "t": -3.99,
+    "mean_R": -0.2725,
+    "t": -3.59,
     "win": 0.296,
-    "pf": 0.57,
-    "max_dd_R": -508.89,
-    "mean_bps": -29.91,
-    "total_R": -508.89
-   },
-   "selected": false,
-   "validated": false
-  },
-  {
-   "rule": "ORB5-low-2R",
-   "or_minutes": 5,
-   "stop": "or_low",
-   "target_r": 2.0,
-   "in_sample": {
-    "n": 3700,
-    "days": 39,
-    "mean_R": -0.0303,
-    "t": -1.43,
-    "win": 0.446,
-    "pf": 0.93,
-    "max_dd_R": -240.3,
-    "mean_bps": -6.06,
-    "total_R": -112.23
-   },
-   "out_of_sample": {
-    "n": 1769,
-    "days": 20,
-    "mean_R": -0.2445,
-    "t": -3.24,
-    "win": 0.349,
-    "pf": 0.54,
-    "max_dd_R": -432.49,
-    "mean_bps": -41.82,
-    "total_R": -432.49
-   },
-   "selected": false,
-   "validated": false
-  },
-  {
-   "rule": "ORB15-mid-2R",
-   "or_minutes": 15,
-   "stop": "or_mid",
-   "target_r": 2.0,
-   "in_sample": {
-    "n": 3237,
-    "days": 39,
-    "mean_R": -0.0372,
-    "t": -1.61,
-    "win": 0.418,
-    "pf": 0.92,
-    "max_dd_R": -212.54,
-    "mean_bps": -5.08,
-    "total_R": -120.47
-   },
-   "out_of_sample": {
-    "n": 1454,
-    "days": 20,
-    "mean_R": -0.2888,
-    "t": -4.68,
-    "win": 0.309,
-    "pf": 0.53,
-    "max_dd_R": -419.86,
-    "mean_bps": -32.23,
-    "total_R": -419.86
-   },
-   "selected": false,
-   "validated": false
-  },
-  {
-   "rule": "ORB15-low-1R",
-   "or_minutes": 15,
-   "stop": "or_low",
-   "target_r": 1.0,
-   "in_sample": {
-    "n": 3237,
-    "days": 39,
-    "mean_R": -0.0256,
-    "t": -1.61,
-    "win": 0.481,
-    "pf": 0.92,
-    "max_dd_R": -143.79,
-    "mean_bps": -6.41,
-    "total_R": -82.91
-   },
-   "out_of_sample": {
-    "n": 1454,
-    "days": 20,
-    "mean_R": -0.1769,
-    "t": -3.38,
-    "win": 0.389,
-    "pf": 0.57,
-    "max_dd_R": -257.19,
-    "mean_bps": -34.02,
-    "total_R": -257.19
-   },
-   "selected": false,
-   "validated": false
-  },
-  {
-   "rule": "ORB30-mid-2R",
-   "or_minutes": 30,
-   "stop": "or_mid",
-   "target_r": 2.0,
-   "in_sample": {
-    "n": 2832,
-    "days": 39,
-    "mean_R": -0.0346,
-    "t": -1.61,
-    "win": 0.436,
-    "pf": 0.92,
-    "max_dd_R": -166.57,
-    "mean_bps": -5.13,
-    "total_R": -97.86
-   },
-   "out_of_sample": {
-    "n": 1141,
-    "days": 20,
-    "mean_R": -0.1467,
-    "t": -3.29,
-    "win": 0.382,
-    "pf": 0.71,
-    "max_dd_R": -168.55,
-    "mean_bps": -15.19,
-    "total_R": -167.42
-   },
-   "selected": false,
-   "validated": false
-  },
-  {
-   "rule": "ORB5-mid-close",
-   "or_minutes": 5,
-   "stop": "or_mid",
-   "target_r": 0.0,
-   "in_sample": {
-    "n": 3698,
-    "days": 39,
-    "mean_R": -0.0626,
-    "t": -1.62,
-    "win": 0.361,
-    "pf": 0.89,
-    "max_dd_R": -390.32,
-    "mean_bps": -7.01,
-    "total_R": -231.38
-   },
-   "out_of_sample": {
-    "n": 1768,
-    "days": 20,
-    "mean_R": -0.3431,
-    "t": -4.08,
-    "win": 0.27,
-    "pf": 0.51,
-    "max_dd_R": -606.67,
-    "mean_bps": -33.69,
-    "total_R": -606.67
-   },
-   "selected": false,
-   "validated": false
-  },
-  {
-   "rule": "ORB5-low-close",
-   "or_minutes": 5,
-   "stop": "or_low",
-   "target_r": 0.0,
-   "in_sample": {
-    "n": 3700,
-    "days": 39,
-    "mean_R": -0.0462,
-    "t": -1.67,
-    "win": 0.441,
-    "pf": 0.89,
-    "max_dd_R": -297.03,
-    "mean_bps": -7.75,
-    "total_R": -170.83
-   },
-   "out_of_sample": {
-    "n": 1769,
-    "days": 20,
-    "mean_R": -0.2611,
-    "t": -3.36,
-    "win": 0.347,
-    "pf": 0.51,
-    "max_dd_R": -461.94,
-    "mean_bps": -43.38,
-    "total_R": -461.94
+    "pf": 0.6,
+    "max_dd_R": -494.92,
+    "mean_bps": -31.38,
+    "total_R": -494.92
    },
    "selected": false,
    "validated": false
@@ -257,56 +77,56 @@
    "stop": "or_mid",
    "target_r": 1.0,
    "in_sample": {
-    "n": 3698,
-    "days": 39,
-    "mean_R": -0.0409,
-    "t": -1.7,
+    "n": 3607,
+    "days": 38,
+    "mean_R": -0.0426,
+    "t": -1.76,
     "win": 0.494,
     "pf": 0.91,
-    "max_dd_R": -302.03,
-    "mean_bps": -3.71,
-    "total_R": -151.3
+    "max_dd_R": -291.1,
+    "mean_bps": -3.96,
+    "total_R": -153.78
    },
    "out_of_sample": {
-    "n": 1768,
+    "n": 1816,
     "days": 20,
-    "mean_R": -0.21,
-    "t": -3.79,
-    "win": 0.408,
-    "pf": 0.63,
-    "max_dd_R": -371.22,
-    "mean_bps": -23.22,
-    "total_R": -371.22
+    "mean_R": -0.2049,
+    "t": -3.53,
+    "win": 0.409,
+    "pf": 0.64,
+    "max_dd_R": -372.17,
+    "mean_bps": -24.76,
+    "total_R": -372.17
    },
    "selected": false,
    "validated": false
   },
   {
-   "rule": "ORB30-low-1R",
-   "or_minutes": 30,
+   "rule": "ORB5-low-2R",
+   "or_minutes": 5,
    "stop": "or_low",
-   "target_r": 1.0,
+   "target_r": 2.0,
    "in_sample": {
-    "n": 2832,
-    "days": 39,
-    "mean_R": -0.0304,
-    "t": -1.7,
-    "win": 0.474,
-    "pf": 0.88,
-    "max_dd_R": -125.37,
-    "mean_bps": -7.4,
-    "total_R": -86.11
+    "n": 3609,
+    "days": 38,
+    "mean_R": -0.0445,
+    "t": -1.78,
+    "win": 0.438,
+    "pf": 0.89,
+    "max_dd_R": -261.83,
+    "mean_bps": -9.95,
+    "total_R": -160.45
    },
    "out_of_sample": {
-    "n": 1141,
+    "n": 1818,
     "days": 20,
-    "mean_R": -0.0814,
-    "t": -2.78,
-    "win": 0.432,
-    "pf": 0.73,
-    "max_dd_R": -99.5,
-    "mean_bps": -16.07,
-    "total_R": -92.87
+    "mean_R": -0.2347,
+    "t": -3.04,
+    "win": 0.344,
+    "pf": 0.56,
+    "max_dd_R": -426.62,
+    "mean_bps": -43.29,
+    "total_R": -426.62
    },
    "selected": false,
    "validated": false
@@ -317,206 +137,206 @@
    "stop": "or_mid",
    "target_r": 1.0,
    "in_sample": {
-    "n": 2832,
-    "days": 39,
-    "mean_R": -0.0347,
-    "t": -1.78,
-    "win": 0.481,
-    "pf": 0.91,
-    "max_dd_R": -165.52,
-    "mean_bps": -3.73,
-    "total_R": -98.17
+    "n": 2741,
+    "days": 38,
+    "mean_R": -0.0343,
+    "t": -1.87,
+    "win": 0.485,
+    "pf": 0.92,
+    "max_dd_R": -136.8,
+    "mean_bps": -4.29,
+    "total_R": -93.89
    },
    "out_of_sample": {
-    "n": 1141,
+    "n": 1181,
     "days": 20,
-    "mean_R": -0.1509,
-    "t": -3.68,
-    "win": 0.425,
-    "pf": 0.68,
-    "max_dd_R": -172.23,
-    "mean_bps": -17.06,
-    "total_R": -172.23
-   },
-   "selected": false,
-   "validated": false
-  },
-  {
-   "rule": "ORB15-low-2R",
-   "or_minutes": 15,
-   "stop": "or_low",
-   "target_r": 2.0,
-   "in_sample": {
-    "n": 3237,
-    "days": 39,
-    "mean_R": -0.0406,
-    "t": -1.85,
-    "win": 0.461,
-    "pf": 0.87,
-    "max_dd_R": -181.05,
-    "mean_bps": -9.04,
-    "total_R": -131.58
-   },
-   "out_of_sample": {
-    "n": 1454,
-    "days": 20,
-    "mean_R": -0.1853,
-    "t": -3.31,
-    "win": 0.371,
-    "pf": 0.56,
-    "max_dd_R": -269.44,
-    "mean_bps": -35.39,
-    "total_R": -269.44
-   },
-   "selected": false,
-   "validated": false
-  },
-  {
-   "rule": "ORB30-low-2R",
-   "or_minutes": 30,
-   "stop": "or_low",
-   "target_r": 2.0,
-   "in_sample": {
-    "n": 2832,
-    "days": 39,
-    "mean_R": -0.0412,
-    "t": -1.89,
-    "win": 0.466,
-    "pf": 0.85,
-    "max_dd_R": -148.79,
-    "mean_bps": -9.06,
-    "total_R": -116.69
-   },
-   "out_of_sample": {
-    "n": 1141,
-    "days": 20,
-    "mean_R": -0.0798,
-    "t": -2.65,
-    "win": 0.427,
+    "mean_R": -0.1223,
+    "t": -3.4,
+    "win": 0.443,
     "pf": 0.74,
-    "max_dd_R": -110.63,
-    "mean_bps": -15.57,
-    "total_R": -91.02
+    "max_dd_R": -144.41,
+    "mean_bps": -14.22,
+    "total_R": -144.41
    },
    "selected": false,
    "validated": false
   },
   {
-   "rule": "ORB30-low-close",
+   "rule": "ORB15-low-1R",
+   "or_minutes": 15,
+   "stop": "or_low",
+   "target_r": 1.0,
+   "in_sample": {
+    "n": 3149,
+    "days": 38,
+    "mean_R": -0.0371,
+    "t": -1.94,
+    "win": 0.475,
+    "pf": 0.88,
+    "max_dd_R": -154.76,
+    "mean_bps": -8.65,
+    "total_R": -116.78
+   },
+   "out_of_sample": {
+    "n": 1484,
+    "days": 20,
+    "mean_R": -0.1619,
+    "t": -3.26,
+    "win": 0.398,
+    "pf": 0.61,
+    "max_dd_R": -240.26,
+    "mean_bps": -33.05,
+    "total_R": -240.26
+   },
+   "selected": false,
+   "validated": false
+  },
+  {
+   "rule": "ORB30-low-1R",
    "or_minutes": 30,
+   "stop": "or_low",
+   "target_r": 1.0,
+   "in_sample": {
+    "n": 2741,
+    "days": 38,
+    "mean_R": -0.0382,
+    "t": -1.94,
+    "win": 0.471,
+    "pf": 0.86,
+    "max_dd_R": -125.41,
+    "mean_bps": -9.61,
+    "total_R": -104.79
+   },
+   "out_of_sample": {
+    "n": 1181,
+    "days": 20,
+    "mean_R": -0.0708,
+    "t": -2.75,
+    "win": 0.434,
+    "pf": 0.76,
+    "max_dd_R": -101.52,
+    "mean_bps": -13.57,
+    "total_R": -83.59
+   },
+   "selected": false,
+   "validated": false
+  },
+  {
+   "rule": "ORB30-mid-2R",
+   "or_minutes": 30,
+   "stop": "or_mid",
+   "target_r": 2.0,
+   "in_sample": {
+    "n": 2741,
+    "days": 38,
+    "mean_R": -0.05,
+    "t": -1.95,
+    "win": 0.435,
+    "pf": 0.89,
+    "max_dd_R": -174.24,
+    "mean_bps": -7.4,
+    "total_R": -136.93
+   },
+   "out_of_sample": {
+    "n": 1181,
+    "days": 20,
+    "mean_R": -0.1146,
+    "t": -3.01,
+    "win": 0.389,
+    "pf": 0.77,
+    "max_dd_R": -160.68,
+    "mean_bps": -11.94,
+    "total_R": -135.32
+   },
+   "selected": false,
+   "validated": false
+  },
+  {
+   "rule": "ORB5-low-close",
+   "or_minutes": 5,
    "stop": "or_low",
    "target_r": 0.0,
    "in_sample": {
-    "n": 2832,
-    "days": 39,
-    "mean_R": -0.0433,
-    "t": -1.92,
-    "win": 0.466,
-    "pf": 0.84,
-    "max_dd_R": -152.06,
-    "mean_bps": -9.18,
-    "total_R": -122.62
+    "n": 3609,
+    "days": 38,
+    "mean_R": -0.0595,
+    "t": -2.01,
+    "win": 0.432,
+    "pf": 0.86,
+    "max_dd_R": -306.09,
+    "mean_bps": -11.33,
+    "total_R": -214.63
    },
    "out_of_sample": {
-    "n": 1141,
+    "n": 1818,
     "days": 20,
-    "mean_R": -0.0843,
-    "t": -2.7,
-    "win": 0.427,
-    "pf": 0.72,
-    "max_dd_R": -113.91,
-    "mean_bps": -16.35,
-    "total_R": -96.17
+    "mean_R": -0.2477,
+    "t": -3.13,
+    "win": 0.342,
+    "pf": 0.54,
+    "max_dd_R": -450.32,
+    "mean_bps": -45.54,
+    "total_R": -450.32
    },
    "selected": false,
    "validated": false
   },
   {
-   "rule": "ORB30-mid-close",
-   "or_minutes": 30,
+   "rule": "ORB5-mid-close",
+   "or_minutes": 5,
    "stop": "or_mid",
    "target_r": 0.0,
    "in_sample": {
-    "n": 2832,
-    "days": 39,
-    "mean_R": -0.0617,
-    "t": -1.99,
-    "win": 0.429,
+    "n": 3607,
+    "days": 38,
+    "mean_R": -0.0849,
+    "t": -2.04,
+    "win": 0.353,
     "pf": 0.86,
-    "max_dd_R": -221.44,
-    "mean_bps": -7.06,
-    "total_R": -174.8
+    "max_dd_R": -417.66,
+    "mean_bps": -9.33,
+    "total_R": -306.12
    },
    "out_of_sample": {
-    "n": 1141,
+    "n": 1816,
     "days": 20,
-    "mean_R": -0.1629,
-    "t": -3.32,
-    "win": 0.379,
-    "pf": 0.68,
-    "max_dd_R": -192.33,
-    "mean_bps": -16.47,
-    "total_R": -185.85
+    "mean_R": -0.3216,
+    "t": -3.66,
+    "win": 0.265,
+    "pf": 0.54,
+    "max_dd_R": -584.01,
+    "mean_bps": -35.86,
+    "total_R": -584.01
    },
    "selected": false,
    "validated": false
   },
   {
-   "rule": "ORB15-mid-close",
+   "rule": "ORB15-mid-2R",
    "or_minutes": 15,
    "stop": "or_mid",
-   "target_r": 0.0,
+   "target_r": 2.0,
    "in_sample": {
-    "n": 3237,
-    "days": 39,
-    "mean_R": -0.0701,
-    "t": -2.03,
-    "win": 0.404,
-    "pf": 0.86,
-    "max_dd_R": -288.82,
-    "mean_bps": -7.62,
-    "total_R": -226.93
+    "n": 3149,
+    "days": 38,
+    "mean_R": -0.059,
+    "t": -2.08,
+    "win": 0.412,
+    "pf": 0.88,
+    "max_dd_R": -236.74,
+    "mean_bps": -7.37,
+    "total_R": -185.78
    },
    "out_of_sample": {
-    "n": 1454,
+    "n": 1484,
     "days": 20,
-    "mean_R": -0.3204,
-    "t": -4.86,
-    "win": 0.297,
-    "pf": 0.49,
-    "max_dd_R": -465.93,
-    "mean_bps": -34.44,
-    "total_R": -465.93
-   },
-   "selected": false,
-   "validated": false
-  },
-  {
-   "rule": "ORB15-low-close",
-   "or_minutes": 15,
-   "stop": "or_low",
-   "target_r": 0.0,
-   "in_sample": {
-    "n": 3237,
-    "days": 39,
-    "mean_R": -0.049,
-    "t": -2.03,
-    "win": 0.46,
-    "pf": 0.85,
-    "max_dd_R": -204.4,
-    "mean_bps": -10.0,
-    "total_R": -158.74
-   },
-   "out_of_sample": {
-    "n": 1454,
-    "days": 20,
-    "mean_R": -0.1869,
-    "t": -3.31,
-    "win": 0.371,
-    "pf": 0.55,
-    "max_dd_R": -271.74,
-    "mean_bps": -35.63,
-    "total_R": -271.74
+    "mean_R": -0.261,
+    "t": -4.32,
+    "win": 0.314,
+    "pf": 0.58,
+    "max_dd_R": -387.37,
+    "mean_bps": -32.41,
+    "total_R": -387.37
    },
    "selected": false,
    "validated": false
@@ -527,26 +347,206 @@
    "stop": "or_mid",
    "target_r": 1.0,
    "in_sample": {
-    "n": 3237,
-    "days": 39,
-    "mean_R": -0.0444,
-    "t": -2.1,
-    "win": 0.484,
+    "n": 3149,
+    "days": 38,
+    "mean_R": -0.0455,
+    "t": -2.18,
+    "win": 0.486,
     "pf": 0.9,
-    "max_dd_R": -212.25,
-    "mean_bps": -4.8,
-    "total_R": -143.67
+    "max_dd_R": -205.31,
+    "mean_bps": -4.04,
+    "total_R": -143.43
    },
    "out_of_sample": {
-    "n": 1454,
+    "n": 1484,
     "days": 20,
-    "mean_R": -0.2577,
-    "t": -5.18,
+    "mean_R": -0.2245,
+    "t": -4.68,
+    "win": 0.392,
+    "pf": 0.59,
+    "max_dd_R": -333.13,
+    "mean_bps": -29.21,
+    "total_R": -333.13
+   },
+   "selected": false,
+   "validated": false
+  },
+  {
+   "rule": "ORB30-low-close",
+   "or_minutes": 30,
+   "stop": "or_low",
+   "target_r": 0.0,
+   "in_sample": {
+    "n": 2741,
+    "days": 38,
+    "mean_R": -0.0533,
+    "t": -2.2,
+    "win": 0.462,
+    "pf": 0.8,
+    "max_dd_R": -157.37,
+    "mean_bps": -12.17,
+    "total_R": -146.09
+   },
+   "out_of_sample": {
+    "n": 1181,
+    "days": 20,
+    "mean_R": -0.076,
+    "t": -2.71,
+    "win": 0.426,
+    "pf": 0.75,
+    "max_dd_R": -117.45,
+    "mean_bps": -15.17,
+    "total_R": -89.73
+   },
+   "selected": false,
+   "validated": false
+  },
+  {
+   "rule": "ORB30-low-2R",
+   "or_minutes": 30,
+   "stop": "or_low",
+   "target_r": 2.0,
+   "in_sample": {
+    "n": 2741,
+    "days": 38,
+    "mean_R": -0.0532,
+    "t": -2.22,
+    "win": 0.462,
+    "pf": 0.8,
+    "max_dd_R": -156.52,
+    "mean_bps": -12.25,
+    "total_R": -145.94
+   },
+   "out_of_sample": {
+    "n": 1181,
+    "days": 20,
+    "mean_R": -0.0706,
+    "t": -2.64,
+    "win": 0.426,
+    "pf": 0.77,
+    "max_dd_R": -115.08,
+    "mean_bps": -14.17,
+    "total_R": -83.43
+   },
+   "selected": false,
+   "validated": false
+  },
+  {
+   "rule": "ORB15-low-2R",
+   "or_minutes": 15,
+   "stop": "or_low",
+   "target_r": 2.0,
+   "in_sample": {
+    "n": 3149,
+    "days": 38,
+    "mean_R": -0.0552,
+    "t": -2.25,
+    "win": 0.454,
+    "pf": 0.83,
+    "max_dd_R": -194.73,
+    "mean_bps": -12.01,
+    "total_R": -173.87
+   },
+   "out_of_sample": {
+    "n": 1484,
+    "days": 20,
+    "mean_R": -0.17,
+    "t": -3.2,
     "win": 0.376,
-    "pf": 0.54,
-    "max_dd_R": -374.63,
-    "mean_bps": -29.8,
-    "total_R": -374.63
+    "pf": 0.6,
+    "max_dd_R": -252.34,
+    "mean_bps": -34.99,
+    "total_R": -252.34
+   },
+   "selected": false,
+   "validated": false
+  },
+  {
+   "rule": "ORB30-mid-close",
+   "or_minutes": 30,
+   "stop": "or_mid",
+   "target_r": 0.0,
+   "in_sample": {
+    "n": 2741,
+    "days": 38,
+    "mean_R": -0.0796,
+    "t": -2.37,
+    "win": 0.427,
+    "pf": 0.82,
+    "max_dd_R": -234.46,
+    "mean_bps": -9.98,
+    "total_R": -218.27
+   },
+   "out_of_sample": {
+    "n": 1181,
+    "days": 20,
+    "mean_R": -0.1362,
+    "t": -3.14,
+    "win": 0.382,
+    "pf": 0.73,
+    "max_dd_R": -187.61,
+    "mean_bps": -14.09,
+    "total_R": -160.8
+   },
+   "selected": false,
+   "validated": false
+  },
+  {
+   "rule": "ORB15-low-close",
+   "or_minutes": 15,
+   "stop": "or_low",
+   "target_r": 0.0,
+   "in_sample": {
+    "n": 3149,
+    "days": 38,
+    "mean_R": -0.0627,
+    "t": -2.4,
+    "win": 0.453,
+    "pf": 0.81,
+    "max_dd_R": -215.27,
+    "mean_bps": -12.82,
+    "total_R": -197.44
+   },
+   "out_of_sample": {
+    "n": 1484,
+    "days": 20,
+    "mean_R": -0.1768,
+    "t": -3.25,
+    "win": 0.376,
+    "pf": 0.58,
+    "max_dd_R": -262.38,
+    "mean_bps": -36.13,
+    "total_R": -262.38
+   },
+   "selected": false,
+   "validated": false
+  },
+  {
+   "rule": "ORB15-mid-close",
+   "or_minutes": 15,
+   "stop": "or_mid",
+   "target_r": 0.0,
+   "in_sample": {
+    "n": 3149,
+    "days": 38,
+    "mean_R": -0.0998,
+    "t": -2.59,
+    "win": 0.397,
+    "pf": 0.8,
+    "max_dd_R": -330.2,
+    "mean_bps": -10.81,
+    "total_R": -314.39
+   },
+   "out_of_sample": {
+    "n": 1484,
+    "days": 20,
+    "mean_R": -0.3023,
+    "t": -4.65,
+    "win": 0.299,
+    "pf": 0.52,
+    "max_dd_R": -448.57,
+    "mean_bps": -36.06,
+    "total_R": -448.57
    },
    "selected": false,
    "validated": false
@@ -557,748 +557,748 @@
  "symbols": [
   {
    "symbol": "SPY",
-   "price": 688.57,
-   "dollar_volume": 51516670767.29
+   "price": 696.1,
+   "dollar_volume": 38408976306.3
   },
   {
    "symbol": "NVDA",
-   "price": 119.22,
-   "dollar_volume": 35291596914.72
+   "price": 123.28,
+   "dollar_volume": 37225117434.56
   },
   {
    "symbol": "MU",
-   "price": 743.26,
-   "dollar_volume": 31027906752.22
+   "price": 801.79,
+   "dollar_volume": 32057584710.8
   },
   {
    "symbol": "QQQ",
-   "price": 626.53,
-   "dollar_volume": 25959488640.559998
+   "price": 638.94,
+   "dollar_volume": 28406056497.180004
   },
   {
    "symbol": "SPCX",
-   "price": 149.25,
-   "dollar_volume": 15608515449.0
+   "price": 147.21,
+   "dollar_volume": 16943020567.830002
   },
   {
    "symbol": "AAPL",
-   "price": 327.68,
-   "dollar_volume": 12994997780.48
-  },
-  {
-   "symbol": "MSFT",
-   "price": 422.28,
-   "dollar_volume": 12889963981.8
-  },
-  {
-   "symbol": "TSLA",
-   "price": 366.18,
-   "dollar_volume": 11326149165.18
-  },
-  {
-   "symbol": "AVGO",
-   "price": 349.95,
-   "dollar_volume": 10937809732.5
-  },
-  {
-   "symbol": "ORCL",
-   "price": 108.32,
-   "dollar_volume": 10583322626.88
+   "price": 326.57,
+   "dollar_volume": 16346259203.17
   },
   {
    "symbol": "AMD",
-   "price": 415.79,
-   "dollar_volume": 9821957696.0
+   "price": 454.45,
+   "dollar_volume": 13444845989.3
+  },
+  {
+   "symbol": "AVGO",
+   "price": 360.68,
+   "dollar_volume": 12068149376.48
+  },
+  {
+   "symbol": "MSFT",
+   "price": 422.29,
+   "dollar_volume": 11634953927.630001
   },
   {
    "symbol": "AMZN",
-   "price": 250.87,
-   "dollar_volume": 9320053558.23
+   "price": 250.29,
+   "dollar_volume": 11353724310.33
   },
   {
    "symbol": "SNDK",
-   "price": 82.25,
-   "dollar_volume": 7777033600.0
+   "price": 92.01,
+   "dollar_volume": 9435461538.18
+  },
+  {
+   "symbol": "TSLA",
+   "price": 363.56,
+   "dollar_volume": 9273802274.28
   },
   {
    "symbol": "META",
-   "price": 657.72,
-   "dollar_volume": 7767843549.4800005
+   "price": 677.91,
+   "dollar_volume": 8477467245.089999
   },
   {
    "symbol": "GOOGL",
-   "price": 262.57,
-   "dollar_volume": 7756365850.309999
+   "price": 266.0,
+   "dollar_volume": 8175147442.0
   },
   {
    "symbol": "IWM",
-   "price": 256.57,
-   "dollar_volume": 6547616625.42
+   "price": 258.46,
+   "dollar_volume": 7309405685.219999
   },
   {
-   "symbol": "GOOG",
-   "price": 258.92,
-   "dollar_volume": 5116477987.400001
+   "symbol": "ORCL",
+   "price": 112.42,
+   "dollar_volume": 5849666889.22
   },
   {
    "symbol": "INTC",
-   "price": 51.32,
-   "dollar_volume": 4620429102.08
+   "price": 53.65,
+   "dollar_volume": 5344163520.3
   },
   {
-   "symbol": "XLF",
-   "price": 52.81,
-   "dollar_volume": 4187107496.2200003
-  },
-  {
-   "symbol": "NET",
-   "price": 343.54,
-   "dollar_volume": 4178400410.5800004
-  },
-  {
-   "symbol": "JPM",
-   "price": 290.41,
-   "dollar_volume": 4126614872.9700003
-  },
-  {
-   "symbol": "V",
-   "price": 417.06,
-   "dollar_volume": 4016795779.08
-  },
-  {
-   "symbol": "BRK.B",
-   "price": 554.25,
-   "dollar_volume": 3590517408.75
-  },
-  {
-   "symbol": "CSCO",
-   "price": 118.44,
-   "dollar_volume": 3575539915.92
-  },
-  {
-   "symbol": "TSM",
-   "price": 317.41,
-   "dollar_volume": 3557802982.9600005
-  },
-  {
-   "symbol": "LLY",
-   "price": 1347.48,
-   "dollar_volume": 3330792692.64
+   "symbol": "GOOG",
+   "price": 261.96,
+   "dollar_volume": 4923485022.12
   },
   {
    "symbol": "SMH",
-   "price": 409.58,
-   "dollar_volume": 3034252194.3199997
-  },
-  {
-   "symbol": "MRVL",
-   "price": 149.16,
-   "dollar_volume": 2919916483.44
-  },
-  {
-   "symbol": "RYTM",
-   "price": 127.58,
-   "dollar_volume": 2823741153.16
-  },
-  {
-   "symbol": "XLE",
-   "price": 56.96,
-   "dollar_volume": 2741815395.84
-  },
-  {
-   "symbol": "BAC",
-   "price": 44.21,
-   "dollar_volume": 2680866415.07
-  },
-  {
-   "symbol": "TLT",
-   "price": 82.33,
-   "dollar_volume": 2655173291.42
-  },
-  {
-   "symbol": "PFE",
-   "price": 26.59,
-   "dollar_volume": 2644912272.33
-  },
-  {
-   "symbol": "PANW",
-   "price": 439.64,
-   "dollar_volume": 2607101250.48
+   "price": 432.29,
+   "dollar_volume": 4660007523.22
   },
   {
    "symbol": "SHOP",
-   "price": 168.52,
-   "dollar_volume": 2583661683.6800003
+   "price": 168.26,
+   "dollar_volume": 4005429468.2599998
   },
   {
-   "symbol": "WDC",
-   "price": 313.16,
-   "dollar_volume": 2505830535.28
+   "symbol": "TSM",
+   "price": 333.1,
+   "dollar_volume": 3991259161.5000005
   },
   {
-   "symbol": "WMT",
-   "price": 120.36,
-   "dollar_volume": 2478213603.6
+   "symbol": "TLT",
+   "price": 81.64,
+   "dollar_volume": 3660770011.08
   },
   {
-   "symbol": "NFLX",
-   "price": 58.57,
-   "dollar_volume": 2397566991.33
-  },
-  {
-   "symbol": "XOM",
-   "price": 146.63,
-   "dollar_volume": 2297422740.69
-  },
-  {
-   "symbol": "LITE",
-   "price": 585.28,
-   "dollar_volume": 2287210444.48
-  },
-  {
-   "symbol": "SKHY",
-   "price": 117.46,
-   "dollar_volume": 2246424379.3599997
-  },
-  {
-   "symbol": "PLTR",
-   "price": 177.96,
-   "dollar_volume": 2245504084.92
-  },
-  {
-   "symbol": "APP",
-   "price": 432.54,
-   "dollar_volume": 2236061811.78
+   "symbol": "MRVL",
+   "price": 159.15,
+   "dollar_volume": 3626806167.4500003
   },
   {
    "symbol": "CRWV",
-   "price": 41.24,
-   "dollar_volume": 2201393179.52
+   "price": 47.16,
+   "dollar_volume": 3191205430.7999997
   },
   {
-   "symbol": "JNJ",
-   "price": 255.67,
-   "dollar_volume": 2109430646.33
+   "symbol": "PANW",
+   "price": 455.27,
+   "dollar_volume": 3184118316.24
+  },
+  {
+   "symbol": "CSCO",
+   "price": 120.15,
+   "dollar_volume": 3153300464.7000003
+  },
+  {
+   "symbol": "PLTR",
+   "price": 182.96,
+   "dollar_volume": 2997404772.32
+  },
+  {
+   "symbol": "NFLX",
+   "price": 59.6,
+   "dollar_volume": 2921389300.4
+  },
+  {
+   "symbol": "XLF",
+   "price": 53.15,
+   "dollar_volume": 2885192527.15
+  },
+  {
+   "symbol": "LLY",
+   "price": 1326.61,
+   "dollar_volume": 2707345688.0
+  },
+  {
+   "symbol": "APP",
+   "price": 448.21,
+   "dollar_volume": 2657417816.97
+  },
+  {
+   "symbol": "WDC",
+   "price": 347.8,
+   "dollar_volume": 2609119084.0
+  },
+  {
+   "symbol": "WMT",
+   "price": 119.43,
+   "dollar_volume": 2410123913.46
   },
   {
    "symbol": "GEV",
-   "price": 706.16,
-   "dollar_volume": 2106521886.56
-  },
-  {
-   "symbol": "STX",
-   "price": 510.69,
-   "dollar_volume": 2027887175.1299999
-  },
-  {
-   "symbol": "COST",
-   "price": 1011.81,
-   "dollar_volume": 2003499146.34
-  },
-  {
-   "symbol": "CRWD",
-   "price": 231.75,
-   "dollar_volume": 1983575364.75
-  },
-  {
-   "symbol": "MA",
-   "price": 639.88,
-   "dollar_volume": 1914221496.16
-  },
-  {
-   "symbol": "DIS",
-   "price": 129.72,
-   "dollar_volume": 1881331624.68
-  },
-  {
-   "symbol": "GE",
-   "price": 329.15,
-   "dollar_volume": 1811281509.8999999
-  },
-  {
-   "symbol": "XLK",
-   "price": 152.0,
-   "dollar_volume": 1810312248.0
-  },
-  {
-   "symbol": "DELL",
-   "price": 298.3,
-   "dollar_volume": 1792794335.4
-  },
-  {
-   "symbol": "MRK",
-   "price": 135.94,
-   "dollar_volume": 1770362524.98
-  },
-  {
-   "symbol": "CVX",
-   "price": 191.42,
-   "dollar_volume": 1753534494.3
-  },
-  {
-   "symbol": "ABBV",
-   "price": 280.53,
-   "dollar_volume": 1697771206.8899999
-  },
-  {
-   "symbol": "UNH",
-   "price": 337.76,
-   "dollar_volume": 1691054548.0
-  },
-  {
-   "symbol": "IBM",
-   "price": 265.64,
-   "dollar_volume": 1684958770.24
-  },
-  {
-   "symbol": "DIA",
-   "price": 477.56,
-   "dollar_volume": 1673916091.08
-  },
-  {
-   "symbol": "ANET",
-   "price": 190.48,
-   "dollar_volume": 1646051777.52
-  },
-  {
-   "symbol": "MSTR",
-   "price": 56.76,
-   "dollar_volume": 1644522294.36
+   "price": 767.02,
+   "dollar_volume": 2385404796.6
   },
   {
    "symbol": "LRCX",
-   "price": 171.27,
-   "dollar_volume": 1639965741.48
-  },
-  {
-   "symbol": "AMAT",
-   "price": 290.13,
-   "dollar_volume": 1635830114.58
-  },
-  {
-   "symbol": "TXN",
-   "price": 259.04,
-   "dollar_volume": 1616880793.7600002
-  },
-  {
-   "symbol": "CRM",
-   "price": 161.1,
-   "dollar_volume": 1607583552.3
-  },
-  {
-   "symbol": "UBER",
-   "price": 57.61,
-   "dollar_volume": 1597802692.15
-  },
-  {
-   "symbol": "GS",
-   "price": 773.76,
-   "dollar_volume": 1570092126.72
-  },
-  {
-   "symbol": "PG",
-   "price": 171.84,
-   "dollar_volume": 1556393200.32
-  },
-  {
-   "symbol": "BA",
-   "price": 150.17,
-   "dollar_volume": 1524360202.4899998
-  },
-  {
-   "symbol": "APH",
-   "price": 70.39,
-   "dollar_volume": 1479176304.68
-  },
-  {
-   "symbol": "PM",
-   "price": 180.5,
-   "dollar_volume": 1472032733.0
-  },
-  {
-   "symbol": "COHR",
-   "price": 251.19,
-   "dollar_volume": 1469123398.26
-  },
-  {
-   "symbol": "KO",
-   "price": 93.33,
-   "dollar_volume": 1464623956.8
-  },
-  {
-   "symbol": "GILD",
-   "price": 154.43,
-   "dollar_volume": 1460932817.66
-  },
-  {
-   "symbol": "PEP",
-   "price": 137.36,
-   "dollar_volume": 1458557297.3600001
-  },
-  {
-   "symbol": "KLAC",
-   "price": 132.71,
-   "dollar_volume": 1450382016.18
-  },
-  {
-   "symbol": "ASML",
-   "price": 1271.99,
-   "dollar_volume": 1404725972.47
-  },
-  {
-   "symbol": "ADBE",
-   "price": 198.12,
-   "dollar_volume": 1400307801.3600001
-  },
-  {
-   "symbol": "AMGN",
-   "price": 464.08,
-   "dollar_volume": 1393832258.48
-  },
-  {
-   "symbol": "NBIS",
-   "price": 85.57,
-   "dollar_volume": 1393150708.6699998
-  },
-  {
-   "symbol": "TMO",
-   "price": 662.67,
-   "dollar_volume": 1345833732.4199998
-  },
-  {
-   "symbol": "C",
-   "price": 104.29,
-   "dollar_volume": 1330769705.49
-  },
-  {
-   "symbol": "INTU",
-   "price": 273.0,
-   "dollar_volume": 1298561628.0
-  },
-  {
-   "symbol": "BMY",
-   "price": 53.5,
-   "dollar_volume": 1287181484.5
-  },
-  {
-   "symbol": "BKNG",
-   "price": 146.51,
-   "dollar_volume": 1282489642.98
-  },
-  {
-   "symbol": "DDOG",
-   "price": 187.03,
-   "dollar_volume": 1276789284.65
-  },
-  {
-   "symbol": "TJX",
-   "price": 136.29,
-   "dollar_volume": 1264394767.02
-  },
-  {
-   "symbol": "WFC",
-   "price": 73.23,
-   "dollar_volume": 1256634489.15
-  },
-  {
-   "symbol": "CAT",
-   "price": 528.5,
-   "dollar_volume": 1236220163.5
-  },
-  {
-   "symbol": "MRNA",
-   "price": 218.63,
-   "dollar_volume": 1227450255.03
-  },
-  {
-   "symbol": "SNOW",
-   "price": 281.93,
-   "dollar_volume": 1217222061.66
-  },
-  {
-   "symbol": "BE",
-   "price": 178.16,
-   "dollar_volume": 1215195687.76
-  },
-  {
-   "symbol": "HD",
-   "price": 330.34,
-   "dollar_volume": 1214736818.8799999
-  },
-  {
-   "symbol": "AXP",
-   "price": 289.59,
-   "dollar_volume": 1211862621.27
-  },
-  {
-   "symbol": "NOW",
-   "price": 77.27,
-   "dollar_volume": 1207187587.33
+   "price": 184.87,
+   "dollar_volume": 2370104759.82
   },
   {
    "symbol": "ACN",
-   "price": 227.78,
-   "dollar_volume": 1186736533.36
+   "price": 220.94,
+   "dollar_volume": 2348755916.54
   },
   {
-   "symbol": "VZ",
-   "price": 47.8,
-   "dollar_volume": 1171366198.2
+   "symbol": "JPM",
+   "price": 291.75,
+   "dollar_volume": 2329589615.25
   },
   {
-   "symbol": "MCD",
-   "price": 282.71,
-   "dollar_volume": 1155213842.6499999
-  },
-  {
-   "symbol": "CEG",
-   "price": 242.28,
-   "dollar_volume": 1150999111.44
-  },
-  {
-   "symbol": "HOOD",
-   "price": 63.93,
-   "dollar_volume": 1147467423.3
-  },
-  {
-   "symbol": "QCOM",
-   "price": 145.98,
-   "dollar_volume": 1139581629.54
-  },
-  {
-   "symbol": "ETN",
-   "price": 306.34,
-   "dollar_volume": 1131303817.12
-  },
-  {
-   "symbol": "SCHW",
-   "price": 89.12,
-   "dollar_volume": 1120109888.96
-  },
-  {
-   "symbol": "LNG",
-   "price": 304.16,
-   "dollar_volume": 1119393964.8000002
-  },
-  {
-   "symbol": "CBRS",
-   "price": 108.97,
-   "dollar_volume": 1070610853.34
-  },
-  {
-   "symbol": "ADI",
-   "price": 323.19,
-   "dollar_volume": 1065838282.11
-  },
-  {
-   "symbol": "HUM",
-   "price": 417.03,
-   "dollar_volume": 1041973642.7399999
-  },
-  {
-   "symbol": "SNPS",
-   "price": 447.22,
-   "dollar_volume": 1034596064.6800001
+   "symbol": "MSTR",
+   "price": 53.63,
+   "dollar_volume": 2322143979.61
   },
   {
    "symbol": "RKLB",
-   "price": 57.02,
-   "dollar_volume": 1026786623.6400001
+   "price": 53.79,
+   "dollar_volume": 2315559880.92
   },
   {
-   "symbol": "MS",
-   "price": 158.24,
-   "dollar_volume": 1022186884.0
+   "symbol": "AMAT",
+   "price": 304.9,
+   "dollar_volume": 2311097484.6
   },
   {
-   "symbol": "ABNB",
-   "price": 180.12,
-   "dollar_volume": 1004565264.0
+   "symbol": "STX",
+   "price": 567.56,
+   "dollar_volume": 2306689270.7599998
   },
   {
-   "symbol": "COF",
-   "price": 163.96,
-   "dollar_volume": 1002671146.4000001
+   "symbol": "NBIS",
+   "price": 93.4,
+   "dollar_volume": 2296119541.4
   },
   {
-   "symbol": "DHR",
-   "price": 221.93,
-   "dollar_volume": 987300878.72
+   "symbol": "BE",
+   "price": 191.94,
+   "dollar_volume": 2208537696.76
   },
   {
-   "symbol": "VLO",
-   "price": 327.2,
-   "dollar_volume": 979142400.8
+   "symbol": "XLK",
+   "price": 156.53,
+   "dollar_volume": 2198462754.29
   },
   {
-   "symbol": "T",
-   "price": 22.3,
-   "dollar_volume": 977817937.4
+   "symbol": "COST",
+   "price": 1013.51,
+   "dollar_volume": 2180036699.27
   },
   {
-   "symbol": "MPC",
-   "price": 335.3,
-   "dollar_volume": 960694183.4
+   "symbol": "SKHY",
+   "price": 128.35,
+   "dollar_volume": 2142549245.35
   },
   {
-   "symbol": "INSM",
-   "price": 170.2,
-   "dollar_volume": 959233924.4
+   "symbol": "QCOM",
+   "price": 157.21,
+   "dollar_volume": 2097391746.98
   },
   {
-   "symbol": "ELV",
-   "price": 356.3,
-   "dollar_volume": 951104725.9
+   "symbol": "DIS",
+   "price": 126.23,
+   "dollar_volume": 2052490332.75
   },
   {
-   "symbol": "BLK",
-   "price": 1061.13,
-   "dollar_volume": 942803393.7
+   "symbol": "CBRS",
+   "price": 127.61,
+   "dollar_volume": 2046177347.76
   },
   {
-   "symbol": "SPGI",
-   "price": 439.46,
-   "dollar_volume": 938836415.86
+   "symbol": "TXN",
+   "price": 273.26,
+   "dollar_volume": 2033417016.02
   },
   {
-   "symbol": "PSX",
-   "price": 229.95,
-   "dollar_volume": 935104552.1999999
+   "symbol": "ASML",
+   "price": 1329.46,
+   "dollar_volume": 2016099500.8
   },
   {
-   "symbol": "RTX",
-   "price": 199.65,
-   "dollar_volume": 931686290.7
+   "symbol": "DELL",
+   "price": 322.68,
+   "dollar_volume": 1998324649.32
   },
   {
-   "symbol": "COIN",
-   "price": 90.3,
-   "dollar_volume": 921173055.6
+   "symbol": "CRWD",
+   "price": 235.13,
+   "dollar_volume": 1995430274.74
   },
   {
-   "symbol": "BABA",
-   "price": 82.9,
-   "dollar_volume": 916903926.9000001
+   "symbol": "BRK.B",
+   "price": 557.78,
+   "dollar_volume": 1985795527.06
   },
   {
-   "symbol": "COP",
-   "price": 123.04,
-   "dollar_volume": 908769133.6
+   "symbol": "BAC",
+   "price": 44.77,
+   "dollar_volume": 1976309169.275
   },
   {
-   "symbol": "CVS",
-   "price": 77.87,
-   "dollar_volume": 905102088.1500001
+   "symbol": "UBER",
+   "price": 58.29,
+   "dollar_volume": 1950345394.92
   },
   {
-   "symbol": "SBUX",
-   "price": 102.9,
-   "dollar_volume": 901971390.6
+   "symbol": "LITE",
+   "price": 630.44,
+   "dollar_volume": 1946839068.16
   },
   {
-   "symbol": "CME",
-   "price": 313.01,
-   "dollar_volume": 880415747.4
+   "symbol": "UNH",
+   "price": 338.88,
+   "dollar_volume": 1940910461.76
+  },
+  {
+   "symbol": "XOM",
+   "price": 146.68,
+   "dollar_volume": 1867020633.72
+  },
+  {
+   "symbol": "V",
+   "price": 418.9,
+   "dollar_volume": 1858802982.6999998
+  },
+  {
+   "symbol": "CAT",
+   "price": 544.49,
+   "dollar_volume": 1802659377.7
+  },
+  {
+   "symbol": "CRM",
+   "price": 156.75,
+   "dollar_volume": 1747400877.75
+  },
+  {
+   "symbol": "ADI",
+   "price": 339.24,
+   "dollar_volume": 1658476851.24
+  },
+  {
+   "symbol": "PG",
+   "price": 172.77,
+   "dollar_volume": 1591969469.22
+  },
+  {
+   "symbol": "JNJ",
+   "price": 253.46,
+   "dollar_volume": 1591606125.3600001
+  },
+  {
+   "symbol": "BA",
+   "price": 150.47,
+   "dollar_volume": 1586110589.74
+  },
+  {
+   "symbol": "GS",
+   "price": 793.15,
+   "dollar_volume": 1583753550.1590002
+  },
+  {
+   "symbol": "NET",
+   "price": 349.12,
+   "dollar_volume": 1583103143.3600001
+  },
+  {
+   "symbol": "AMGN",
+   "price": 466.91,
+   "dollar_volume": 1559019960.5600002
+  },
+  {
+   "symbol": "XLE",
+   "price": 57.19,
+   "dollar_volume": 1522948882.84
+  },
+  {
+   "symbol": "IBM",
+   "price": 267.75,
+   "dollar_volume": 1493859717.0
+  },
+  {
+   "symbol": "NOW",
+   "price": 75.9,
+   "dollar_volume": 1470424474.242
+  },
+  {
+   "symbol": "GE",
+   "price": 320.09,
+   "dollar_volume": 1449049030.4499998
+  },
+  {
+   "symbol": "MA",
+   "price": 642.28,
+   "dollar_volume": 1429191179.52
+  },
+  {
+   "symbol": "MRNA",
+   "price": 220.83,
+   "dollar_volume": 1401668738.25
+  },
+  {
+   "symbol": "KLAC",
+   "price": 140.91,
+   "dollar_volume": 1387958849.97
+  },
+  {
+   "symbol": "PEP",
+   "price": 136.1,
+   "dollar_volume": 1375461169.3999999
+  },
+  {
+   "symbol": "COHR",
+   "price": 258.85,
+   "dollar_volume": 1374351650.2
+  },
+  {
+   "symbol": "ABBV",
+   "price": 284.64,
+   "dollar_volume": 1370428028.6399999
+  },
+  {
+   "symbol": "ANET",
+   "price": 204.12,
+   "dollar_volume": 1352207636.64
+  },
+  {
+   "symbol": "PFE",
+   "price": 25.48,
+   "dollar_volume": 1335686239.16
+  },
+  {
+   "symbol": "WFC",
+   "price": 74.24,
+   "dollar_volume": 1330308712.9599998
+  },
+  {
+   "symbol": "INTU",
+   "price": 269.89,
+   "dollar_volume": 1322811317.22
+  },
+  {
+   "symbol": "C",
+   "price": 105.45,
+   "dollar_volume": 1319785942.95
+  },
+  {
+   "symbol": "GILD",
+   "price": 155.24,
+   "dollar_volume": 1307954904.52
+  },
+  {
+   "symbol": "MPWR",
+   "price": 1382.66,
+   "dollar_volume": 1304400061.3400002
+  },
+  {
+   "symbol": "ARM",
+   "price": 170.79,
+   "dollar_volume": 1259779831.6799998
+  },
+  {
+   "symbol": "HOOD",
+   "price": 64.6,
+   "dollar_volume": 1255466180.6
+  },
+  {
+   "symbol": "APH",
+   "price": 73.34,
+   "dollar_volume": 1231054290.52
+  },
+  {
+   "symbol": "KO",
+   "price": 93.11,
+   "dollar_volume": 1162617456.34
+  },
+  {
+   "symbol": "JBL",
+   "price": 287.17,
+   "dollar_volume": 1138755104.8200002
+  },
+  {
+   "symbol": "CVX",
+   "price": 192.61,
+   "dollar_volume": 1130063479.27
+  },
+  {
+   "symbol": "LSCC",
+   "price": 170.5,
+   "dollar_volume": 1127609252.0
   },
   {
    "symbol": "LIN",
-   "price": 487.88,
-   "dollar_volume": 860741802.12
+   "price": 487.91,
+   "dollar_volume": 1108769620.0800002
   },
   {
-   "symbol": "PRM",
-   "price": 29.81,
-   "dollar_volume": 860086377.37
+   "symbol": "HD",
+   "price": 328.49,
+   "dollar_volume": 1091132421.89
   },
   {
-   "symbol": "SOFI",
-   "price": 12.04,
-   "dollar_volume": 845149268.88
+   "symbol": "INSM",
+   "price": 169.9,
+   "dollar_volume": 1086188029.8
   },
   {
-   "symbol": "WELL",
-   "price": 251.38,
-   "dollar_volume": 843760237.9399999
+   "symbol": "CEG",
+   "price": 252.0,
+   "dollar_volume": 1081195920.0
   },
   {
-   "symbol": "XEL",
-   "price": 77.12,
-   "dollar_volume": 837510478.375
+   "symbol": "DIA",
+   "price": 479.49,
+   "dollar_volume": 1059290266.98
   },
   {
-   "symbol": "MDT",
-   "price": 94.28,
-   "dollar_volume": 830931311.76
+   "symbol": "FTNT",
+   "price": 174.13,
+   "dollar_volume": 1042897306.4399999
   },
   {
-   "symbol": "HWM",
-   "price": 235.12,
-   "dollar_volume": 823936658.88
+   "symbol": "SNOW",
+   "price": 280.74,
+   "dollar_volume": 1038157187.7950001
   },
   {
-   "symbol": "RBLX",
-   "price": 71.65,
-   "dollar_volume": 820986621.8000001
+   "symbol": "ADBE",
+   "price": 201.28,
+   "dollar_volume": 1024797394.5600001
   },
   {
-   "symbol": "PWR",
-   "price": 581.31,
-   "dollar_volume": 816297010.4699999
-  },
-  {
-   "symbol": "SPOT",
-   "price": 612.82,
-   "dollar_volume": 812804614.7
-  },
-  {
-   "symbol": "NEE",
-   "price": 79.2,
-   "dollar_volume": 807906290.4
-  },
-  {
-   "symbol": "HLT",
-   "price": 351.64,
-   "dollar_volume": 807764903.04
-  },
-  {
-   "symbol": "TTWO",
-   "price": 207.68,
-   "dollar_volume": 807737715.84
-  },
-  {
-   "symbol": "MO",
-   "price": 73.63,
-   "dollar_volume": 803782778.56
-  },
-  {
-   "symbol": "LMT",
-   "price": 588.22,
-   "dollar_volume": 803124412.34
+   "symbol": "MS",
+   "price": 161.36,
+   "dollar_volume": 1019536217.2
   },
   {
    "symbol": "VRT",
-   "price": 168.22,
-   "dollar_volume": 798355634.4399999
+   "price": 181.0,
+   "dollar_volume": 1010396662.0
+  },
+  {
+   "symbol": "MRK",
+   "price": 134.17,
+   "dollar_volume": 1004945643.6399999
+  },
+  {
+   "symbol": "NXPI",
+   "price": 252.66,
+   "dollar_volume": 984561950.76
+  },
+  {
+   "symbol": "FFIV",
+   "price": 436.95,
+   "dollar_volume": 975944429.1
+  },
+  {
+   "symbol": "GM",
+   "price": 82.55,
+   "dollar_volume": 974451651.55
+  },
+  {
+   "symbol": "CVS",
+   "price": 76.69,
+   "dollar_volume": 968889545.5949999
+  },
+  {
+   "symbol": "TJX",
+   "price": 139.83,
+   "dollar_volume": 959153537.58
+  },
+  {
+   "symbol": "ALAB",
+   "price": 207.41,
+   "dollar_volume": 955201036.16
+  },
+  {
+   "symbol": "BKNG",
+   "price": 146.09,
+   "dollar_volume": 950062276.03
+  },
+  {
+   "symbol": "TMO",
+   "price": 698.11,
+   "dollar_volume": 941975181.4200001
+  },
+  {
+   "symbol": "IREN",
+   "price": 12.29,
+   "dollar_volume": 939851510.8499999
+  },
+  {
+   "symbol": "PWR",
+   "price": 605.65,
+   "dollar_volume": 905007653.75
+  },
+  {
+   "symbol": "MELI",
+   "price": 1418.38,
+   "dollar_volume": 904197392.6800001
+  },
+  {
+   "symbol": "ISRG",
+   "price": 407.17,
+   "dollar_volume": 899827377.35
+  },
+  {
+   "symbol": "COIN",
+   "price": 86.57,
+   "dollar_volume": 880081527.8199999
+  },
+  {
+   "symbol": "ETN",
+   "price": 315.15,
+   "dollar_volume": 875801534.8499999
+  },
+  {
+   "symbol": "DASH",
+   "price": 166.06,
+   "dollar_volume": 869531342.88
+  },
+  {
+   "symbol": "BSX",
+   "price": 45.71,
+   "dollar_volume": 857439927.47
+  },
+  {
+   "symbol": "TER",
+   "price": 237.69,
+   "dollar_volume": 857066642.73
+  },
+  {
+   "symbol": "PM",
+   "price": 177.05,
+   "dollar_volume": 853365242.5500001
+  },
+  {
+   "symbol": "SBUX",
+   "price": 100.61,
+   "dollar_volume": 852873082.81
+  },
+  {
+   "symbol": "CIEN",
+   "price": 279.37,
+   "dollar_volume": 852693393.37
+  },
+  {
+   "symbol": "LNG",
+   "price": 300.98,
+   "dollar_volume": 846919194.5600001
   },
   {
    "symbol": "MCHP",
-   "price": 56.76,
-   "dollar_volume": 796768329.72
+   "price": 59.3,
+   "dollar_volume": 845380681.4
+  },
+  {
+   "symbol": "MOD",
+   "price": 253.24,
+   "dollar_volume": 842189885.1600001
+  },
+  {
+   "symbol": "PRAX",
+   "price": 355.35,
+   "dollar_volume": 833220060.45
+  },
+  {
+   "symbol": "SNPS",
+   "price": 451.12,
+   "dollar_volume": 824342854.0
+  },
+  {
+   "symbol": "KMB",
+   "price": 102.38,
+   "dollar_volume": 824085695.92
+  },
+  {
+   "symbol": "BLK",
+   "price": 1082.32,
+   "dollar_volume": 821032799.52
   },
   {
    "symbol": "ROST",
-   "price": 192.51,
-   "dollar_volume": 795554697.87
+   "price": 197.99,
+   "dollar_volume": 797753187.4000001
+  },
+  {
+   "symbol": "HLT",
+   "price": 350.29,
+   "dollar_volume": 797436235.87
+  },
+  {
+   "symbol": "ALKS",
+   "price": 67.91,
+   "dollar_volume": 789306181.5699999
+  },
+  {
+   "symbol": "TTWO",
+   "price": 201.58,
+   "dollar_volume": 782950629.0200001
+  },
+  {
+   "symbol": "CMCSA",
+   "price": 25.59,
+   "dollar_volume": 782840067.6
+  },
+  {
+   "symbol": "ABNB",
+   "price": 182.21,
+   "dollar_volume": 775498879.12
+  },
+  {
+   "symbol": "CRDO",
+   "price": 92.63,
+   "dollar_volume": 773198820.25
+  },
+  {
+   "symbol": "CDNS",
+   "price": 307.23,
+   "dollar_volume": 768740460.1800001
+  },
+  {
+   "symbol": "MCD",
+   "price": 278.96,
+   "dollar_volume": 764975870.2449999
+  },
+  {
+   "symbol": "TMUS",
+   "price": 154.07,
+   "dollar_volume": 758598927.03
+  },
+  {
+   "symbol": "CLS",
+   "price": 229.98,
+   "dollar_volume": 755039978.64
+  },
+  {
+   "symbol": "MAR",
+   "price": 395.77,
+   "dollar_volume": 752037800.53
+  },
+  {
+   "symbol": "T",
+   "price": 22.41,
+   "dollar_volume": 749306228.04
+  },
+  {
+   "symbol": "ORKA",
+   "price": 121.75,
+   "dollar_volume": 747124353.75
+  },
+  {
+   "symbol": "REGN",
+   "price": 1022.52,
+   "dollar_volume": 745333233.36
   },
   {
    "symbol": "NKE",
-   "price": 33.8,
-   "dollar_volume": 793044769.4
+   "price": 33.6,
+   "dollar_volume": 744030940.8000001
   },
   {
-   "symbol": "CB",
-   "price": 349.11,
-   "dollar_volume": 789955285.59
+   "symbol": "NOC",
+   "price": 544.84,
+   "dollar_volume": 740468885.255
+  },
+  {
+   "symbol": "SMCI",
+   "price": 23.04,
+   "dollar_volume": 738384791.04
   }
  ],
  "eligible": {}
