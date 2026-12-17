@@ -1,0 +1,13 @@
+[
+ {
+  "date": "2026-12-17",
+  "symbol": "LRCX",
+  "rule": "ORB5-low-1R",
+  "status": "WATCH",
+  "breakout_slot": 42,
+  "published": "13:12",
+  "entry": 198.63,
+  "stop": 194.53,
+  "target": 202.73
+ }
+]
