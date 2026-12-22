@@ -1,0 +1,13 @@
+[
+ {
+  "date": "2026-12-22",
+  "symbol": "ON",
+  "rule": "ORB5-mid-2R",
+  "status": "WATCH",
+  "breakout_slot": 61,
+  "published": "14:47",
+  "entry": 68.2,
+  "stop": 67.75,
+  "target": 69.1
+ }
+]
