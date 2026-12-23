@@ -1,0 +1,13 @@
+[
+ {
+  "date": "2026-12-23",
+  "symbol": "MRNA",
+  "rule": "ORB5-mid-2R",
+  "status": "WATCH",
+  "breakout_slot": 58,
+  "published": "14:26",
+  "entry": 250.8,
+  "stop": 249.1,
+  "target": 254.2
+ }
+]
