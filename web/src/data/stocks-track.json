@@ -287,6 +287,18 @@
    "R": -0.4571,
    "net_bps": -101.77,
    "pnl_per_share": -2.0192
+  },
+  {
+   "date": "2026-12-22",
+   "symbol": "ON",
+   "rule": "ORB5-mid-2R",
+   "status": "WATCH",
+   "entry": 68.2536,
+   "exit": 67.7365,
+   "outcome": "stop",
+   "R": -1.031,
+   "net_bps": -76.08,
+   "pnl_per_share": -0.5171
   }
  ],
  "summary": {
@@ -302,16 +314,16 @@
    "total_R": 0.0
   },
   "WATCH": {
-   "n": 24,
-   "days": 7,
-   "mean_R": 0.1981,
-   "t": 1.11,
-   "win": 0.5,
-   "pf": 2.05,
+   "n": 25,
+   "days": 8,
+   "mean_R": 0.149,
+   "t": 0.33,
+   "win": 0.48,
+   "pf": 1.67,
    "max_dd_R": -1.93,
-   "mean_bps": 82.19,
-   "total_R": 4.76
+   "mean_bps": 75.86,
+   "total_R": 3.72
   }
  },
- "generated": "2026-12-22T02:55:48Z"
+ "generated": "2026-12-23T01:45:29Z"
 }
