@@ -299,6 +299,18 @@
    "R": -1.031,
    "net_bps": -76.08,
    "pnl_per_share": -0.5171
+  },
+  {
+   "date": "2026-12-23",
+   "symbol": "MRNA",
+   "rule": "ORB5-mid-2R",
+   "status": "WATCH",
+   "entry": 250.6901,
+   "exit": 249.0502,
+   "outcome": "stop",
+   "R": -1.0358,
+   "net_bps": -65.7,
+   "pnl_per_share": -1.6399
   }
  ],
  "summary": {
@@ -314,16 +326,16 @@
    "total_R": 0.0
   },
   "WATCH": {
-   "n": 25,
-   "days": 8,
-   "mean_R": 0.149,
-   "t": 0.33,
-   "win": 0.48,
-   "pf": 1.67,
-   "max_dd_R": -1.93,
-   "mean_bps": 75.86,
-   "total_R": 3.72
+   "n": 26,
+   "days": 9,
+   "mean_R": 0.1034,
+   "t": -0.17,
+   "win": 0.462,
+   "pf": 1.41,
+   "max_dd_R": -2.52,
+   "mean_bps": 70.41,
+   "total_R": 2.69
   }
  },
- "generated": "2026-12-23T01:45:29Z"
+ "generated": "2026-12-24T01:52:42Z"
 }
