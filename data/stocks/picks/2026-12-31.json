@@ -1,0 +1,57 @@
+[
+ {
+  "date": "2026-12-31",
+  "symbol": "NFLX",
+  "rule": "ORB30-low-2R",
+  "status": "WATCH",
+  "breakout_slot": 67,
+  "published": "15:23",
+  "entry": 62.36,
+  "stop": 61.61,
+  "target": 63.86
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "UBER",
+  "rule": "ORB30-low-2R",
+  "status": "WATCH",
+  "breakout_slot": 68,
+  "published": "15:23",
+  "entry": 58.3,
+  "stop": 57.79,
+  "target": 59.32
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "ADBE",
+  "rule": "ORB30-low-2R",
+  "status": "WATCH",
+  "breakout_slot": 69,
+  "published": "15:23",
+  "entry": 202.12,
+  "stop": 200.31,
+  "target": 205.74
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "DASH",
+  "rule": "ORB30-low-2R",
+  "status": "WATCH",
+  "breakout_slot": 69,
+  "published": "15:23",
+  "entry": 172.45,
+  "stop": 170.02,
+  "target": 177.31
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "T",
+  "rule": "ORB30-low-2R",
+  "status": "WATCH",
+  "breakout_slot": 67,
+  "published": "15:23",
+  "entry": 24.18,
+  "stop": 24.04,
+  "target": 24.46
+ }
+]
