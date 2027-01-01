@@ -311,6 +311,66 @@
    "R": -1.0358,
    "net_bps": -65.7,
    "pnl_per_share": -1.6399
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "ADBE",
+   "rule": "ORB30-low-2R",
+   "status": "WATCH",
+   "entry": 202.1504,
+   "exit": 202.4295,
+   "outcome": "close",
+   "R": 0.1485,
+   "net_bps": 13.52,
+   "pnl_per_share": 0.2791
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "DASH",
+   "rule": "ORB30-low-2R",
+   "status": "WATCH",
+   "entry": 172.5895,
+   "exit": 173.5153,
+   "outcome": "close",
+   "R": 0.3584,
+   "net_bps": 53.35,
+   "pnl_per_share": 0.9258
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "NFLX",
+   "rule": "ORB30-low-2R",
+   "status": "WATCH",
+   "entry": 62.2775,
+   "exit": 62.2925,
+   "outcome": "close",
+   "R": 0.0198,
+   "net_bps": 2.12,
+   "pnl_per_share": 0.015
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "T",
+   "rule": "ORB30-low-2R",
+   "status": "WATCH",
+   "entry": 24.1897,
+   "exit": 24.2601,
+   "outcome": "close",
+   "R": 0.4646,
+   "net_bps": 28.76,
+   "pnl_per_share": 0.0704
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "UBER",
+   "rule": "ORB30-low-2R",
+   "status": "WATCH",
+   "entry": 58.2216,
+   "exit": 58.3333,
+   "outcome": "close",
+   "R": 0.2546,
+   "net_bps": 18.88,
+   "pnl_per_share": 0.1117
   }
  ],
  "summary": {
@@ -326,16 +386,16 @@
    "total_R": 0.0
   },
   "WATCH": {
-   "n": 26,
-   "days": 9,
-   "mean_R": 0.1034,
-   "t": -0.17,
-   "win": 0.462,
-   "pf": 1.41,
+   "n": 31,
+   "days": 10,
+   "mean_R": 0.1269,
+   "t": -0.06,
+   "win": 0.548,
+   "pf": 1.6,
    "max_dd_R": -2.52,
-   "mean_bps": 70.41,
-   "total_R": 2.69
+   "mean_bps": 62.82,
+   "total_R": 3.93
   }
  },
- "generated": "2026-12-31T01:57:07Z"
+ "generated": "2027-01-01T02:08:23Z"
 }
